@@ -1,43 +1,19 @@
 Learning Python
 
-what is module?
-A module is a file containing code writtenby somebody else(usually) which can be imported used in our program.
+Concatinate
 
-pip install = modules
+Arun + Rai
+ArunRai
 
-pip install flask
+always input type is string
 
-built in module and external module
-
-REPL(Read evaluate print loop)
-
-# = single line comment
-
-"""            
-Hi
-Hello
-""" = multi line comment
-
-multiline print or multiline string
-Write a program to print twinkle twinkle little star poem?
-print('''Twinkle, twinkle, little star, how I wonder what you are. Up above the world so high,
-like a diamond in the sky. Twinkle, twinkle, little star, how I wonder what you are.
-When the blazing sun is set, and the grass with dew is wet. Then you show your little
-light, twinkle, twinkle all the night. Twinkle, twinkle little star, how I wonder what you
-are.
-Then the traveler in the dark thanks you for your tiny spark. How could he see where to
-go if you did not twinkle so? Twinkle, twinkle little star, how I wonder what you are.
-As your bright and tiny spark lights the traveler in the dark, though I know not what you
-are, twinkle, twinkle, little star. Twinkle, twinkle, little star, how I wonder what you are.''')
-
-pyttx
-python to text
-
-Variable
-Variable is a container where you can store data.
+Strings in python
+To existing string you cannot change
 
 
-Type Casting in Python is the process of converting one data type into another. Python is a dynamically typed language, but sometimes we need to explicitly convert types. This is called type casting.
+
+
+
 
 
 
